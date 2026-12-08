@@ -1,0 +1,119 @@
+Notebook[{Cell[
+CellGroupData[{Cell[
+BoxData[{RowBox[{RowBox[{"m"," ","="," ","\"\\\"DATO and I were strolling in the Supreme Pontiff's gardens at the Vaticanand we went from topic to topic marveling at the ingenuity that menshowed in various enterprises, till Dato gave expression to his warmadmiration for those men who can exploit what are called 'ciphers.' \\\"So wrote Leon Battista Alberti near the beginning of the succinct butsuggestive work that earned him the title of Father of WesternCryptology. Alberti was the first of a group of writers who, element byelement, developed a type of cipher to which most of today's systems ofcryptography belong. The species is polyalphabetic substitution.It was the amateurs of cryptology who created the species. Theprofessionals, who almost certainly surpassed them in cryptanalyticexpertise, concentrated on the down-to-earth problems of the systemsthat were then in use but are now outdated. The amateurs, unfettered tothese realities, soared into the empyrean of theory. There were fourwhose thought took wings: a famous architect, an intellectual cleric, anecclesiastical courtier, and a natural scientist.The architect was Alberti, a man who, perhaps better than anyoneexcept Leonardo da Vinci, epitomizes the Renaissance ideal of theuniversal man. Born in 1404, the illegitimate but favored son of a familyof rich Florentine merchants, Alberti enjoyed extraordinary intellectualand athletic aptitudes. He painted, composed music, and was regardedas one of the best organists of his day. Writings poured from his pen. HisDe Re Aedificatoria, the first printed book on architecture, written whileGothic churches were still being built, helped shape the thoughts ofthose who built such utterly non-Gothic structures as St. Peter's Basilicain Rome. Jacob Burckhardt, author of the classic The Civilization of theRenaissaance in Italy, singled out Alberti as one of the truly all-sidedmen who tower above their numerous many-sided contemporaries. Andanother great Renaissance scholar, John Symonds, declared that \\\"Hepresents the spirit of the 15th century at its very best.\\\"Among his friends was the pontifical secretary, Leonardo Dato, one ofthe learned men of his age, who during that memorable stroll in theVatican gardens brought the conversation around to cryptology. \\\"You'vealways been interested in these secrets of nature,\\\" Dato said. \\\"What doyou think of these decipherers? Have you tried your hand at it, as muchas you know how to?\\\"Alberti smiled. He knew that Date's duties included ciphers (it wasbefore the curia had a separate cipher secretary). \\\"You're the head of thepapel secretariat,\\\" he teased. \\\"Could it be that you had to use thesethings a few times in matters of great importance to His Holiness?\\\"\\\"That's why I brought it up,\\\" Dato replied candidly. \\\"And because ofthe post I have, I want to be able to do it myself without having to useoutside interpreters. For when they bring me letters in cipher interceptedby spies, it's no joking matter. So please\[LongDash]if you've thought up any newideas having to do with this business, tell me about them.\\\" So Albertipromised that he would do some work on it so that Dato would see thatit was profitable to have asked him, and the result was the essay that hewrote in 1466 or early 1467, when he was 62 or 63.He implied that he thought up the idea of frequency analysis all byhimself, but the conception that he set forth is far too matured for that.Nevertheless, his remarkably lucid Latin essay, totaling about 25manuscript pages, constitutes the West's oldest extant text oncryptanalysis.\""}],";"}],"\n",RowBox[
+{"StringLength","[","m","]"}],"\n",RowBox[{"h"," ","="," ",RowBox[{"Hash","[",RowBox[
+{RowBox[{"StringToByteArray","[","m","]"}],","," ","\"SHA224\""}],"]"}]}]}],"Input",
+CellLabel -> "In[1]:= ",ExpressionUUID -> "41cc036c-1f68-4085-a184-81be5b1d825f"],Cell[
+BoxData[
+"3511",StandardForm],"Output",CellLabel -> "Out[2]= ",ExpressionUUID -> "6e0b5d83-dd88-4903-a78e-782d5502e62e"],Cell[
+BoxData[
+"12488997515959678448921756998832943878359648836057796288011104090347",StandardForm],
+"Output",CellLabel -> "Out[3]= ",ExpressionUUID -> "e6b9e021-01dd-4b7c-9a2d-53479e0c4389"]},
+Open],ExpressionUUID -> "bf3aa9ed-682a-4498-82b2-20a2dcf09b4f"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"p"," ","="," ",RowBox[{"RandomPrime","[",RowBox[
+{"{",RowBox[{RowBox[{RowBox[{"2","^","1535"}]," ","+"," ",RowBox[{"2","^","1534"}]}],","," ",RowBox[
+{RowBox[{"2","^","1536"}]," ","-"," ","1"}]}],"}"}],"]"}]}],";"}],"\n",RowBox[{RowBox[
+{"q"," ","="," ",RowBox[{"RandomPrime","[",RowBox[{"{",RowBox[{RowBox[{RowBox[{"2","^","1535"}]," ","+"," ",RowBox[
+{"2","^","1534"}]}],","," ",RowBox[{RowBox[{"2","^","1536"}]," ","-"," ","1"}]}],"}"}],"]"}]}],";"}],"\n",RowBox[
+{"n"," ","="," ",RowBox[{"p","*","q"}]}],"\n",RowBox[{RowBox[{"Length","[",RowBox[
+{"IntegerDigits","[",RowBox[{"n",","," ","2"}],"]"}],"]"}],"  ",RowBox[{"(*"," ",RowBox[
+{RowBox[{"number"," ","of"," ","bits"," ","in"," ","n"}],","," ",RowBox[{"must"," ","be"," ","3072"}]}]," ","*)"}]}]}],
+"Input",CellLabel -> "In[4]:= ",ExpressionUUID -> "6d836f11-8e91-4b06-b273-45892229a558"],Cell[
+BoxData[
+"4530405730901257099682589872936617888519290826044458753108293549474475289645966595858899223340479618798184613333240842669655015183957326486493705294672390475540166796612059165467121429020455215108052146031614389718863734704620141492461782063174735434205878140102412638690039313969217354016979336029929948703549796264086327884520027963318737619817598262878101358901908127821639529031141758914528775601644174678622863671387824616479264625452513109174979308253218339681989680973196443226879355169679261718183082416971564630651622206235988445417380205408161660960814583835189290910272054465430608887343181739672852711582883104499221760844565716741788254325354078653702482161541395842751676462800109693604495997812357039827186181110969234216731709414595319725194600694431098727207738155971681695339265494548011193970897550005613392173597191942611968873666828518350874578820434725005908161401470660432691755800289553695179623478811",
+StandardForm],"Output",CellLabel -> "Out[6]= ",ExpressionUUID -> "2153e99a-1a67-4947-bc63-0079a08e387b"],Cell[
+BoxData[
+"3072",StandardForm],"Output",CellLabel -> "Out[7]= ",ExpressionUUID -> "29704f12-f5ce-4604-a996-665029efe09e"]},
+Open],ExpressionUUID -> "ae786b36-ddaf-4b86-a5b1-161d4895182a"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"phi"," ","="," ",RowBox[{RowBox[{"(",RowBox[{"p"," ","-"," ","1"}],")"}],"*",RowBox[
+{"(",RowBox[{"q"," ","-"," ","1"}],")"}]}]}],";"}],"\n",RowBox[{RowBox[{"e"," ","="," ","65537"}],";"}],"\n",RowBox[
+{RowBox[{"GCD","[",RowBox[{"e",","," ","phi"}],"]"}],"  ",RowBox[{"(*"," ",RowBox[
+{"must"," ","be"," ","1"}]," ","*)"}]}],"\n",RowBox[{"d"," ","="," ",RowBox[{"PowerMod","[",RowBox[
+{"e",","," ",RowBox[{"-","1"}],","," ","phi"}],"]"}]}]}],"Input",CellLabel -> "In[8]:= ",
+ExpressionUUID -> "6a846d4e-ad86-45c2-8a0a-461d5a0df609"],Cell[
+BoxData["1",StandardForm],
+"Output",CellLabel -> "Out[10]= ",ExpressionUUID -> "08b2323d-6bd8-439a-8c3e-a35c1aaab396"],Cell[
+BoxData[
+"1795239892450152537936690098725360736146695496473359992343598020657828757375310931145087703589609773108150425076891903567922558925910123576822886712889543016155425663488032356183242191611779940130859121296992930726137772407632102088274295133751131104968592631619690498905661244545532671373742364720650636553873204586391228392526132203295659184684422950195222428409639655149426714206307146787468335480334760767258735821687623865754711114683335603480083199342906757570380907135925136549561738547299143969817912941623969577642331407559593396402116070328907825611604007726795536165583580386089397925974846749160036119215106640697411416695273157166230319960125674777674420884436410746004461181879136759949108053949529828987840529925604754444163643056284407496440494939899095006745672761633975309976639469111720868648214473189418652264332736548225019056914691625069438717953505377585105998716969655393734446892338545914296100140913",
+StandardForm],"Output",CellLabel -> "Out[11]= ",ExpressionUUID -> "012a343d-5c75-4368-9d53-5aefc9233743"]},
+Open],ExpressionUUID -> "252be6ef-3053-45c7-92d7-1e29581623cf"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"s"," ","="," ",RowBox[{"PowerMod","[",RowBox[{"h",","," ","d",","," ","n"}],"]"}]}]],
+"Input",CellLabel -> "In[12]:= ",ExpressionUUID -> "cca3a319-8e47-452e-b9f4-c0dee6f72d65"],Cell[
+BoxData[
+"2666463859649355353512691320685615509769506002200928067152996716821888106425737747690907132875798385229635699478298013015020292370117897056427984062143898033720247286800545319698869208796319127003189002170256474914851579935918238284020695135175660658459241228721686387632647058513652605227273244742429485418450051981397566735410410942884557616923025054288365264356831246403665782451698229868048311291090142094662101390184103138991303401496476584888176013825674821245011158913318110462831094064517502157971253605909793533516651022210637813070877406925540576101235401934382652732793857185018695594568523694136235964238432607718946339353386460067185037293158264945766336020256564724032656742331351880555890244427278620136353606062142028721697653076481904065245772877049038712481944817430535558771032022601754031191222633988941879172973382845247309436519909270878203819998977252208018913886888782007732271320448897288377295359185",
+StandardForm],"Output",CellLabel -> "Out[12]= ",ExpressionUUID -> "b1bc6f27-75f9-4b2b-b859-803a27509905"]},
+Open],ExpressionUUID -> "90436a07-53d2-4744-a6c1-53aaa955a19c"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{RowBox[{"PowerMod","[",RowBox[{"s",","," ","e",","," ","n"}],"]"}]," ","=="," ","h"," "," ",RowBox[
+{"(*"," ",RowBox[{"True"," ","means"," ","the"," ","signature"," ","is"," ","valid"}]," ","*)"}]}]],
+"Input",CellLabel -> "In[13]:= ",ExpressionUUID -> "6008c714-107f-4295-9900-748efec6e34a"],Cell[
+BoxData[
+"True",StandardForm],"Output",CellLabel -> "Out[13]= ",ExpressionUUID -> "6fb2716e-5676-4f9e-b759-f68fe4d4da1f"]},
+Open],ExpressionUUID -> "887b7439-535a-43c3-97cf-065b78270842"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{"h"," ","="," ",RowBox[{"Hash","[",RowBox[{RowBox[{"StringToByteArray","[","m","]"}],","," ","\"SHA\""}],"]"}]," "," ",RowBox[
+{"(*"," ",RowBox[{RowBox[{"\"SHA\""," ","is"," ","SHA"}],"-",RowBox[{"1"," ","in"," ","Wolfram"}]}]," ","*)"}]}]],
+"Input",CellLabel -> "In[14]:= ",ExpressionUUID -> "d884f757-e1b6-4450-ad9b-7c9be083cc1f"],Cell[
+BoxData[
+"673635129167822319826807381697246809112359881806",StandardForm],"Output",CellLabel -> "Out[14]= ",
+ExpressionUUID -> "15129ef1-68b9-4395-b7ea-6611dbbb6f1c"]},Open],ExpressionUUID -> "c7d47c47-5d16-4fbd-b75d-756594dacc2d"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"p"," ","="," ","32317006071311007300153513477825163362488057133489075174588434139269806834136210002792056362640164685458556357935330816928829023080573472625273554742461245741026202527916572972862706300325263428213145766931414223654220941111348629991657478268034230553086349050635557712219187890332729569696129743856241741236237225197346402691855797767976823014625397933058015226858730761197532436467475855460715043896844940366130497697812854295958659597567051283852132784468522925504568272879113720098931873959143374175837826000278034973198552060607533234122603254684088120031105907484281003994966956119696956248629032338072839127039"}],";"}],"\n",RowBox[
+{RowBox[{"g"," ","="," ","2"}],";"}],"\n",RowBox[{"x"," ","="," ",RowBox[{"RandomInteger","[",RowBox[
+{"{",RowBox[{"2",","," ",RowBox[{"p"," ","-"," ","2"}]}],"}"}],"]"}],"  ",RowBox[
+{"(*"," ",RowBox[{"private"," ","key"}]," ","*)"}]}],"\n",RowBox[{"y"," ","="," ",RowBox[
+{"PowerMod","[",RowBox[{"g",","," ","x",","," ","p"}],"]"}],"  ",RowBox[{"(*"," ",RowBox[
+{"public"," ","key"}]," ","*)"}]}]}],"Input",CellLabel -> "In[15]:= ",ExpressionUUID -> "736d22a7-6bf8-446e-8898-015f685954ff"],Cell[
+BoxData[
+"3201706313959778366473481356354714168657211857237576699618525502049057485839972792955113532153135324365490751074607886106031126132584231215731870704085276715678406080562892255168443465179412757485865699496264845044254807644977396818638528424606287903498633695549431323023156081478326689722141211115622545690901927289633061249774239895668649010318941154970377498322231946362616548123788996251811431081649097168656908200342041521697552749320178028727443946423153630096273481679717823918657690768791605371649323159713886479481145256470662678032697754732951765830151338098513250530711858296637028821564087255652093574128",
+StandardForm],"Output",CellLabel -> "Out[17]= ",ExpressionUUID -> "c8cb3621-5353-40a9-be13-323c60059644"],Cell[
+BoxData[
+"18359991775726340161774105046744709271517282531124106018462571679253436790365315324960264117660599399299026727330533064437747594368535502963308294713371362866089398629630828497505778210496157572138784589516937118594967378997890188008104224406079440991847854866877605244930297365722573707958872848514967320666386863066023785582841876297738055191686214526913777445398584446969270947522671672219442349260216398246847998804926099760933334264754028082976287260740349741181197059652085948551194005530237736531997533751614995353947886090965554946176610798037993738234796323162699202965844804284444562156757498403384781955367",
+StandardForm],"Output",CellLabel -> "Out[18]= ",ExpressionUUID -> "982f36fb-7eac-411a-9f59-0c8a1e78e92e"]},
+Open],ExpressionUUID -> "0991b48d-a6da-4b18-833c-841269e0aefd"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{RowBox[{"k"," ","="," ",RowBox[{"RandomInteger","[",RowBox[
+{"{",RowBox[{"2",","," ",RowBox[{"p"," ","-"," ","2"}]}],"}"}],"]"}]}],";"}],"\n",RowBox[
+{RowBox[{"While","[",RowBox[{RowBox[{RowBox[{"GCD","[",RowBox[{"k",","," ",RowBox[
+{"p"," ","-"," ","1"}]}],"]"}]," ","\[NotEqual]"," ","1"}],","," ",RowBox[{"k"," ","="," ",RowBox[
+{"RandomInteger","[",RowBox[{"{",RowBox[{"2",","," ",RowBox[{"p"," ","-"," ","2"}]}],"}"}],"]"}]}]}],"]"}],";"}],"\n","k"}],
+"Input",CellLabel -> "In[19]:= ",ExpressionUUID -> "8f80b91a-f20a-4841-a82e-de1f7776c7b9"],Cell[
+BoxData[
+"31597970856078688727421702027982236408349222303600571338489025751894764595049391976814872806799510105686982949062311741145277761046058913433409119800863746441132980475330813071383499349838514330614455479468931340678347454896834233564457502693925182385511792400879588860381396830351580873362406783222504620690772112590798188467408677935869045588265316309636564439662981079056401888411809343765497100481010271545355681483384974594882845283562990367155621065406489987185170493360320042406494212469625242444732860559563076789786464375102151422773979767884718806593746546294506218885360684376684534309062664685596925467035",
+StandardForm],"Output",CellLabel -> "Out[21]= ",ExpressionUUID -> "e2a3b869-00d7-4bdf-b5a3-a06ac956b9e1"]},
+Open],ExpressionUUID -> "9a757e0e-3e50-4a7f-9bed-7e82115e8770"],Cell[
+CellGroupData[
+{Cell[
+BoxData[{RowBox[{"r"," ","="," ",RowBox[{"PowerMod","[",RowBox[{"g",","," ","k",","," ","p"}],"]"}]}],"\n",RowBox[
+{"s"," ","="," ",RowBox[{"Mod","[",RowBox[{RowBox[{RowBox[{"(",RowBox[{"h"," ","-"," ",RowBox[
+{"x","*","r"}]}],")"}],"*",RowBox[{"PowerMod","[",RowBox[{"k",","," ",RowBox[{"-","1"}],","," ",RowBox[
+{"p"," ","-"," ","1"}]}],"]"}]}],","," ",RowBox[{"p"," ","-"," ","1"}]}],"]"}]}]}],
+"Input",CellLabel -> "In[22]:= ",ExpressionUUID -> "279854ab-b49b-460e-9656-0620d2cd75d7"],Cell[
+BoxData[
+"30484074867111502668238077505002045013246090808554814395316311805352301203231038929750816269801701420851620690539215761108837139218310216351100675407289144366024249919610835707077815553945171235076584992743520180729539196370355900233340184368150843436568855000514040816310478332858159204800400954064287074241630145489854346257987222354235546428134142643489386886431891596244312633739585409178324166213540435141205323397548975105529046625947050125226421827041485366529134159858792896918192014965346374721055793567867036433801280003998509007848601361849358482562268480442506889056179422616433011424565029987834130861895",
+StandardForm],"Output",CellLabel -> "Out[22]= ",ExpressionUUID -> "2f786efb-50c6-40d6-a858-0a4d69d489ad"],Cell[
+BoxData[
+"11776527664077592376891722883892372499748040115837648975047088165815931481519099551516338367588789187536863786595984917453902010294205128129239476231583643182721072123947104578922574875407332000665042443384124370718977813057022257758571052314519354145829698807460129637539165671643332659873853633558227292962605807529293065816533339048900854717864598265319294583527811639904936052489325341719052848690958837796365935489200704178234319285472086348723416480645217407179990822914807172540519843340677573718876177182468146913608808290720816052329840954051761431171640783960323163772877250763253698535205921202304791594084",
+StandardForm],"Output",CellLabel -> "Out[23]= ",ExpressionUUID -> "c7639b63-ab27-4127-95d5-32575b01a5d5"]},
+Open],ExpressionUUID -> "026fb4b0-e09f-4174-916d-03b99e8eb0f6"],Cell[
+CellGroupData[
+{Cell[
+BoxData[RowBox[{RowBox[{"Mod","[",RowBox[{RowBox[{RowBox[{"PowerMod","[",RowBox[
+{"y",","," ","r",","," ","p"}],"]"}],"*",RowBox[{"PowerMod","[",RowBox[{"r",","," ","s",","," ","p"}],"]"}]}],","," ","p"}],"]"}]," ","=="," ",RowBox[
+{"PowerMod","[",RowBox[{"g",","," ","h",","," ","p"}],"]"}]," "," ",RowBox[{"(*"," ",RowBox[
+{"True"," ","means"," ","the"," ","signature"," ","is"," ","valid"}]," ","*)"}]}]],
+"Input",CellLabel -> "In[24]:= ",ExpressionUUID -> "5ac376a9-7ff1-465e-9e87-a928c4947899"],Cell[
+BoxData[
+"True",StandardForm],"Output",CellLabel -> "Out[24]= ",ExpressionUUID -> "79d7791b-f6c3-4991-bac8-d7f9eaed3a01"]},
+Open],ExpressionUUID -> "07cf5d80-df00-43af-9672-1b7ed07d748f"]},StyleDefinitions -> "Default.nb",
+FrontEndVersion -> "15. for Wolfram Cloud 1.77.1 (August 27, 2026)"]
